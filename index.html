@@ -1,7 +1,7 @@
 <title>Warnie Kathy Studio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="canonical" href="https://www.warnie-kathy.com/">
-<meta name="description" content="Warnie Kathy Studio builds web and mobile software and advises teams on technology decisions. Based in Singapore.">
+<meta name="description" content="Warnie Kathy Studio builds web applications, mobile apps and software-as-a-service products. Based in Singapore.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -135,7 +135,7 @@ h3 { font-family: var(--f-display); font-weight: 700; font-size: var(--step-2); 
 p { margin: 0; }
 
 /* Services: two practices */
-.practices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 5vw, 4rem); }
+.practices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 3.5rem); }
 .practice { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
 .practice-tag {
   font-family: var(--f-mono); font-size: var(--step--1); color: var(--accent);
@@ -144,10 +144,11 @@ p { margin: 0; }
 .practice p { color: var(--muted); max-width: 46ch; }
 .list { list-style: none; padding: 0; margin: 0.5rem 0 0; border-top: 1px solid var(--line); }
 .list li {
-  display: flex; justify-content: space-between; gap: 1rem; align-items: baseline;
+  display: grid; gap: 0.15rem;
   padding: 0.85rem 0; border-bottom: 1px solid var(--line);
 }
-.list li span:last-child { font-family: var(--f-mono); font-size: var(--step--1); color: var(--muted); text-align: right; }
+.list li span:first-child { font-weight: 500; }
+.list li span:last-child { font-family: var(--f-mono); font-size: var(--step--1); color: var(--muted); }
 
 /* Process: a real sequence, so it is numbered */
 .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; counter-reset: step; }
@@ -192,14 +193,12 @@ p { margin: 0; }
   .section-head { gap: 0.75rem; margin-bottom: 2.25rem; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.25rem; }
   .steps li:nth-child(3) { border-left: 0; padding-left: 0; }
-  .commit { grid-template-columns: minmax(0, 1fr); }
+  .commit, .practices { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
-  .practices, .steps { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); }
   .steps li, .steps li + li { border-left: 0; padding: 0; }
   .nav a:not(.btn) { display: none; }
-  .list li { flex-direction: column; gap: 0.15rem; }
-  .list li span:last-child { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) {
   .panel .cursor { animation: none; }
@@ -234,7 +233,7 @@ p { margin: 0; }
       <div>
         <p class="eyebrow"><b>●</b>&nbsp; Software studio · Singapore</p>
         <h1>We build the software your business <em>runs on.</em></h1>
-        <p class="lede">Warnie Kathy Studio designs, builds and maintains web and mobile applications, and helps teams make sound technology decisions.</p>
+        <p class="lede">Warnie Kathy Studio designs, builds and runs web applications, mobile apps and software-as-a-service products, from first prototype to paying customers.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#contact">Tell us about your project</a>
           <a class="btn" href="#services">See what we do</a>
@@ -255,31 +254,43 @@ p { margin: 0; }
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Services</p>
-        <h2>Two practices, one team that owns the work end to end.</h2>
+        <h2>Three kinds of software, one team that owns the work end to end.</h2>
       </div>
 
       <div class="practices">
         <article class="practice">
-          <span class="practice-tag">&lt;build /&gt;</span>
-          <h3>Software &amp; applications</h3>
-          <p>Custom products and internal tools, from first prototype to production. We write the code, set up the infrastructure and stay on to keep it running.</p>
+          <span class="practice-tag">&lt;web /&gt;</span>
+          <h3>Web applications</h3>
+          <p>Fast, secure web apps for your customers and your team, built to work on any screen.</p>
           <ul class="list">
-            <li><span>Web applications</span><span>dashboards, portals, SaaS</span></li>
-            <li><span>Mobile apps</span><span>iOS &amp; Android</span></li>
+            <li><span>Customer portals &amp; dashboards</span><span>accounts, self-service</span></li>
             <li><span>Internal tools &amp; automation</span><span>replace the spreadsheet</span></li>
-            <li><span>Integrations &amp; APIs</span><span>payments, CRM, ERP</span></li>
+            <li><span>Booking &amp; e-commerce</span><span>payments, scheduling</span></li>
+            <li><span>Integrations &amp; APIs</span><span>CRM, ERP, payment gateways</span></li>
           </ul>
         </article>
 
         <article class="practice">
-          <span class="practice-tag">&lt;advise /&gt;</span>
-          <h3>Technology consulting</h3>
-          <p>Independent advice for founders and managers who need to decide what to build, what to buy and who to hire, before the money is spent.</p>
+          <span class="practice-tag">&lt;mobile /&gt;</span>
+          <h3>Mobile apps</h3>
+          <p>iOS and Android apps, from the first screen design to approval on the App Store and Google Play.</p>
           <ul class="list">
-            <li><span>Architecture &amp; code review</span><span>a second pair of eyes</span></li>
-            <li><span>Product &amp; technical roadmaps</span><span>what to build first</span></li>
-            <li><span>Vendor &amp; platform selection</span><span>build vs. buy</span></li>
-            <li><span>Fractional technical lead</span><span>part-time CTO support</span></li>
+            <li><span>iOS &amp; Android apps</span><span>native or cross-platform</span></li>
+            <li><span>App backends</span><span>login, payments, push notifications</span></li>
+            <li><span>Store launch</span><span>listings, review, releases</span></li>
+            <li><span>Ongoing updates</span><span>every new iOS &amp; Android version</span></li>
+          </ul>
+        </article>
+
+        <article class="practice">
+          <span class="practice-tag">&lt;saas /&gt;</span>
+          <h3>SaaS products</h3>
+          <p>Subscription software that serves many customers from one platform, and the systems to run it as a business.</p>
+          <ul class="list">
+            <li><span>Multi-tenant platforms</span><span>one codebase, many customers</span></li>
+            <li><span>Subscriptions &amp; billing</span><span>plans, trials, invoices</span></li>
+            <li><span>Admin &amp; analytics</span><span>usage, revenue, churn</span></li>
+            <li><span>Hosting &amp; scaling</span><span>monitoring, backups, uptime</span></li>
           </ul>
         </article>
       </div>
