@@ -22,7 +22,7 @@ doc = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:title" content="Warnie Kathy Studio">
-<meta property="og:description" content="Web applications, mobile apps and SaaS products, built in Singapore.">
+<meta property="og:description" content="We design, build and run web apps, mobile apps and SaaS products. Singapore.">
 <meta property="og:url" content="https://www.warnie-kathy.com/">
 <style>html{{-webkit-text-size-adjust:100%}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}</style>
 {head}

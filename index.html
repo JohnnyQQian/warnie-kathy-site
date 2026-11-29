@@ -1,7 +1,7 @@
 <title>Warnie Kathy Studio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="canonical" href="https://www.warnie-kathy.com/">
-<meta name="description" content="Warnie Kathy Studio builds web applications, mobile apps and software-as-a-service products. Based in Singapore.">
+<meta name="description" content="Warnie Kathy Studio designs, builds and runs its own web apps, mobile apps and SaaS products. Based in Singapore.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -158,12 +158,6 @@ p { margin: 0; }
 .steps h3 { font-size: var(--step-1); margin: 0; }
 .steps p { color: var(--muted); font-size: 0.9875rem; }
 
-/* Commitments */
-.commit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); }
-.commit div { display: grid; gap: 0.6rem; align-content: start; min-width: 0; }
-.commit h3 { font-size: var(--step-1); margin: 0; }
-.commit p { color: var(--muted); }
-
 /* Contact */
 .contact .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end; }
 .contact h2 { font-size: var(--step-3); font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; max-width: 14ch; }
@@ -193,7 +187,7 @@ p { margin: 0; }
   .section-head { gap: 0.75rem; margin-bottom: 2.25rem; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.25rem; }
   .steps li:nth-child(3) { border-left: 0; padding-left: 0; }
-  .commit, .practices { grid-template-columns: minmax(0, 1fr); }
+  .practices { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
   .steps { grid-template-columns: minmax(0, 1fr); }
@@ -220,9 +214,9 @@ p { margin: 0; }
       </span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#services">Services</a>
+      <a href="#products">What we make</a>
       <a href="#process">How we work</a>
-      <a class="btn" href="#contact">Start a project</a>
+      <a class="btn" href="#contact">Get in touch</a>
     </nav>
   </div>
 </header>
@@ -231,12 +225,12 @@ p { margin: 0; }
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow"><b>●</b>&nbsp; Software studio · Singapore</p>
+        <p class="eyebrow"><b>●</b>&nbsp; Product studio · Singapore</p>
         <h1>We design, build and run web apps, mobile apps and <em>SaaS products.</em></h1>
         <p class="lede">From first prototype to paying customers, Warnie Kathy Studio takes care of the whole life cycle.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#contact">Tell us about your project</a>
-          <a class="btn" href="#services">See what we do</a>
+          <a class="btn btn-primary" href="#products">See what we make</a>
+          <a class="btn" href="#contact">Get in touch</a>
         </div>
       </div>
 
@@ -250,47 +244,44 @@ p { margin: 0; }
     </div>
   </section>
 
-  <section class="block" id="services">
+  <section class="block" id="products">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Services</p>
-        <h2>Three kinds of software, one team that owns the work end to end.</h2>
+        <p class="eyebrow">What we make</p>
+        <h2>Our own products, on the web, on your phone and by subscription.</h2>
       </div>
 
       <div class="practices">
         <article class="practice">
           <span class="practice-tag">&lt;web /&gt;</span>
-          <h3>Web applications</h3>
-          <p>Fast, secure web apps for your customers and your team, built to work on any screen.</p>
+          <h3>Web apps</h3>
+          <p>Tools that run in the browser, with nothing to install.</p>
           <ul class="list">
-            <li><span>Customer portals &amp; dashboards</span><span>accounts, self-service</span></li>
-            <li><span>Internal tools &amp; automation</span><span>replace the spreadsheet</span></li>
-            <li><span>Booking &amp; e-commerce</span><span>payments, scheduling</span></li>
-            <li><span>Integrations &amp; APIs</span><span>CRM, ERP, payment gateways</span></li>
+            <li><span>Any browser</span><span>Chrome, Safari, Edge, Firefox</span></li>
+            <li><span>Any screen</span><span>phone, tablet, desktop</span></li>
+            <li><span>Always up to date</span><span>new features without reinstalling</span></li>
           </ul>
         </article>
 
         <article class="practice">
           <span class="practice-tag">&lt;mobile /&gt;</span>
           <h3>Mobile apps</h3>
-          <p>iOS and Android apps, from the first screen design to approval on the App Store and Google Play.</p>
+          <p>Apps for iPhone and Android, made for the way people use their phones.</p>
           <ul class="list">
-            <li><span>iOS &amp; Android apps</span><span>native or cross-platform</span></li>
-            <li><span>App backends</span><span>login, payments, push notifications</span></li>
-            <li><span>Store launch</span><span>listings, review, releases</span></li>
-            <li><span>Ongoing updates</span><span>every new iOS &amp; Android version</span></li>
+            <li><span>iPhone &amp; iPad</span><span>App Store</span></li>
+            <li><span>Android</span><span>Google Play</span></li>
+            <li><span>Kept current</span><span>updated for each new iOS &amp; Android release</span></li>
           </ul>
         </article>
 
         <article class="practice">
           <span class="practice-tag">&lt;saas /&gt;</span>
           <h3>SaaS products</h3>
-          <p>Subscription software that serves many customers from one platform, and the systems to run it as a business.</p>
+          <p>Subscription software for individuals, teams and businesses.</p>
           <ul class="list">
-            <li><span>Multi-tenant platforms</span><span>one codebase, many customers</span></li>
-            <li><span>Subscriptions &amp; billing</span><span>plans, trials, invoices</span></li>
-            <li><span>Admin &amp; analytics</span><span>usage, revenue, churn</span></li>
-            <li><span>Hosting &amp; scaling</span><span>monitoring, backups, uptime</span></li>
+            <li><span>Flexible plans</span><span>start small, upgrade as you grow</span></li>
+            <li><span>Built for teams</span><span>shared workspaces and roles</span></li>
+            <li><span>Reliable service</span><span>monitoring, backups, support</span></li>
           </ul>
         </article>
       </div>
@@ -301,59 +292,36 @@ p { margin: 0; }
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">How we work</p>
-        <h2>You see working software early, and every week after.</h2>
+        <h2>One team looks after every stage of a product's life.</h2>
       </div>
       <ol class="steps">
         <li>
-          <span class="step-n">01 / Scope</span>
-          <h3>Agree on the problem</h3>
-          <p>We define the users, the outcome and what "done" means, and write it down with a fixed estimate.</p>
+          <span class="step-n">01 / Design</span>
+          <h3>Start from a real problem</h3>
+          <p>We talk to the people who have the problem, then design around what they actually need.</p>
         </li>
         <li>
-          <span class="step-n">02 / Prototype</span>
-          <h3>Click before we code</h3>
-          <p>A clickable prototype lets you test the idea with real users before development starts.</p>
+          <span class="step-n">02 / Build</span>
+          <h3>Ship early, learn fast</h3>
+          <p>Early versions reach real users quickly, and their feedback decides what comes next.</p>
         </li>
         <li>
-          <span class="step-n">03 / Build</span>
-          <h3>Ship in small steps</h3>
-          <p>Weekly releases you can open and try, with a short written update on what changed.</p>
+          <span class="step-n">03 / Launch</span>
+          <h3>Release everywhere</h3>
+          <p>Products go live on the web, the App Store and Google Play.</p>
         </li>
         <li>
           <span class="step-n">04 / Run</span>
           <h3>Keep it healthy</h3>
-          <p>Hosting, monitoring and fixes after launch, so the software keeps working as your business grows.</p>
+          <p>Hosting, monitoring, support and regular updates for as long as people rely on the product.</p>
         </li>
       </ol>
     </div>
   </section>
 
-  <section class="block">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Our commitments</p>
-        <h2>Small studio, direct line.</h2>
-      </div>
-      <div class="commit">
-        <div>
-          <h3>You talk to the builders</h3>
-          <p>The people on your calls are the people writing your code. No hand-offs between sales and delivery.</p>
-        </div>
-        <div>
-          <h3>You own everything</h3>
-          <p>Source code, accounts, domains and data are in your name from day one.</p>
-        </div>
-        <div>
-          <h3>Plain-English updates</h3>
-          <p>Progress, risks and costs explained without jargon, so you can make decisions with confidence.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="block contact" id="contact">
     <div class="wrap">
-      <h2>Tell us what you're building.</h2>
+      <h2>Questions or feedback? Write to us.</h2>
       <div class="contact-card">
         <div class="contact-row">
           <span class="label">Email</span>
