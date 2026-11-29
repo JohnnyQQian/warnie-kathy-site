@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Warnie Kathy Studio">
+<meta property="og:description" content="Software and technology consulting studio in Singapore.">
+<meta property="og:url" content="https://www.warnie-kathy.com/">
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Warnie Kathy Studio</title>
+<link rel="canonical" href="https://www.warnie-kathy.com/">
+<meta name="description" content="Warnie Kathy Studio builds web and mobile software and advises teams on technology decisions. Based in Singapore.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: left-aligned, asymmetric. Hero splits copy / mark panel; sections share one 12-col measure and hairline rules. */
+:root {
+  --bg: #F2F5F3;
+  --surface: #E5ECE8;
+  --ink: #10201B;
+  --muted: #52645E;
+  --line: #CBD6D1;
+  --accent: #2D46F0;
+  --accent-ink: #FFFFFF;
+
+  --f-display: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: 1.75rem;
+  --step-3: clamp(2.5rem, 5.6vw, 4.5rem);
+  --wrap: 72rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C1412; --surface: #15201C; --ink: #E3ECE8; --muted: #93A59F; --line: #263430;
+    --accent: #8597FF; --accent-ink: #0C1412; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0C1412; --surface: #15201C; --ink: #E3ECE8; --muted: #93A59F; --line: #263430;
+  --accent: #8597FF; --accent-ink: #0C1412; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-left: max(24px, env(safe-area-inset-left, 0px));
+  padding-right: max(24px, env(safe-area-inset-right, 0px));
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* ---------- Logo ---------- */
+.mark { display: block; overflow: visible; }
+.mark path { fill: none; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+.mark .ink { stroke: var(--ink); }
+.mark .acc { stroke: var(--accent); }
+.lockup { display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+.lockup .mark { width: 3.1rem; height: auto; }
+.lockup-text { display: grid; line-height: 1; gap: 0.3rem; }
+.lockup-name { font-family: var(--f-display); font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; }
+.lockup-sub { font-family: var(--f-mono); font-size: 0.625rem; letter-spacing: 0.32em; color: var(--muted); text-transform: uppercase; }
+
+/* ---------- Header ---------- */
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+  padding-block: 1.5rem;
+}
+.nav { display: flex; align-items: center; gap: 1.75rem; flex-wrap: wrap; font-size: 0.9375rem; }
+.nav a { text-decoration: none; color: var(--muted); }
+.nav a:hover { color: var(--ink); }
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font: 600 0.9375rem/1 var(--f-body);
+  padding: 0.85rem 1.25rem; border-radius: 999px; text-decoration: none;
+  border: 1.5px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.btn:hover { background: var(--ink); color: var(--bg); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.nav .btn { color: var(--ink); padding: 0.65rem 1rem; }
+.nav .btn:hover { color: var(--bg); }
+
+/* ---------- Hero ---------- */
+.hero .wrap {
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem); align-items: center;
+  padding-block: clamp(2.5rem, 7vw, 6rem) clamp(3rem, 7vw, 6rem);
+}
+.eyebrow {
+  font-family: var(--f-mono); font-size: var(--step--1); letter-spacing: 0.08em;
+  color: var(--muted); text-transform: uppercase; margin: 0 0 1.25rem;
+}
+.eyebrow b { color: var(--accent); font-weight: 500; }
+h1 {
+  font-family: var(--f-display); font-weight: 800; font-size: var(--step-3);
+  line-height: 1.02; letter-spacing: -0.035em; margin: 0; text-wrap: balance;
+}
+h1 em { font-style: normal; color: var(--accent); }
+.lede { font-size: var(--step-1); color: var(--muted); max-width: 34ch; margin: 1.5rem 0 2.25rem; line-height: 1.5; }
+.actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+.panel {
+  background: var(--surface); border-radius: 20px;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  display: grid; gap: 2rem; min-width: 0;
+}
+.panel .mark { width: 100%; max-width: 22rem; height: auto; margin-inline: auto; }
+.panel .cursor { animation: blink 1.1s steps(1, end) infinite; }
+@keyframes blink { 50% { opacity: 0.12; } }
+.panel-meta {
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  font-family: var(--f-mono); font-size: var(--step--1); color: var(--muted);
+  border-top: 1px solid var(--line); padding-top: 1rem;
+}
+.panel-meta span b { color: var(--ink); font-weight: 500; }
+
+/* ---------- Sections ---------- */
+section.block .wrap { padding-block: clamp(3.5rem, 8vw, 6rem); border-top: 1px solid var(--line); }
+.section-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem; margin-bottom: 3rem; }
+.section-head .eyebrow { margin: 0.6rem 0 0; }
+h2 {
+  font-family: var(--f-display); font-weight: 700; font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  line-height: 1.1; letter-spacing: -0.025em; margin: 0; text-wrap: balance; max-width: 22ch;
+}
+h3 { font-family: var(--f-display); font-weight: 700; font-size: var(--step-2); letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 0.75rem; }
+p { margin: 0; }
+
+/* Services: two practices */
+.practices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 5vw, 4rem); }
+.practice { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+.practice-tag {
+  font-family: var(--f-mono); font-size: var(--step--1); color: var(--accent);
+  display: inline-flex; align-items: center; gap: 0.5rem;
+}
+.practice p { color: var(--muted); max-width: 46ch; }
+.list { list-style: none; padding: 0; margin: 0.5rem 0 0; border-top: 1px solid var(--line); }
+.list li {
+  display: flex; justify-content: space-between; gap: 1rem; align-items: baseline;
+  padding: 0.85rem 0; border-bottom: 1px solid var(--line);
+}
+.list li span:last-child { font-family: var(--f-mono); font-size: var(--step--1); color: var(--muted); text-align: right; }
+
+/* Process: a real sequence, so it is numbered */
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; counter-reset: step; }
+.steps li { padding: 0 1.5rem 0 0; display: grid; gap: 0.75rem; align-content: start; min-width: 0; position: relative; }
+.steps li + li { padding-left: 1.5rem; border-left: 1px solid var(--line); }
+.step-n { font-family: var(--f-mono); font-size: var(--step--1); color: var(--accent); }
+.steps h3 { font-size: var(--step-1); margin: 0; }
+.steps p { color: var(--muted); font-size: 0.9875rem; }
+
+/* Commitments */
+.commit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); }
+.commit div { display: grid; gap: 0.6rem; align-content: start; min-width: 0; }
+.commit h3 { font-size: var(--step-1); margin: 0; }
+.commit p { color: var(--muted); }
+
+/* Contact */
+.contact .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end; }
+.contact h2 { font-size: var(--step-3); font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; max-width: 14ch; }
+.contact-card { display: grid; gap: 1.25rem; min-width: 0; }
+.contact-row { display: grid; gap: 0.35rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+.contact-row .label { font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.email-line { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.email {
+  font-family: var(--f-display); font-weight: 700; font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  letter-spacing: -0.01em; user-select: all; overflow-wrap: anywhere; text-decoration: none;
+}
+.email:hover { color: var(--accent); }
+.copy { padding: 0.5rem 0.85rem; font-size: 0.8125rem; }
+.copy-status { font-family: var(--f-mono); font-size: 0.75rem; color: var(--accent); min-height: 1em; }
+
+/* Footer */
+.site-footer .wrap {
+  display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+  padding-block: 2rem 2.5rem; border-top: 1px solid var(--line);
+  font-size: var(--step--1); color: var(--muted);
+}
+.legal { font-family: var(--f-mono); display: flex; gap: 0.4rem 1.25rem; flex-wrap: wrap; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero .wrap, .contact .wrap, .section-head { grid-template-columns: minmax(0, 1fr); }
+  .section-head { gap: 0.75rem; margin-bottom: 2.25rem; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.25rem; }
+  .steps li:nth-child(3) { border-left: 0; padding-left: 0; }
+  .commit { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .practices, .steps { grid-template-columns: minmax(0, 1fr); }
+  .steps li, .steps li + li { border-left: 0; padding: 0; }
+  .nav a:not(.btn) { display: none; }
+  .list li { flex-direction: column; gap: 0.15rem; }
+  .list li span:last-child { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel .cursor { animation: none; }
+  .btn { transition: none; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="lockup" href="#top" aria-label="Warnie Kathy Studio, home">
+      <svg class="mark" viewBox="0 0 112 64" aria-hidden="true">
+        <path class="ink" d="M8 22 L18 52 L30 28 L42 52 L52 22"/>
+        <path class="ink" d="M68 8 V52"/>
+        <path class="acc" d="M98 22 L80 37 L98 52"/>
+      </svg>
+      <span class="lockup-text">
+        <span class="lockup-name">Warnie Kathy</span>
+        <span class="lockup-sub">Studio</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">How we work</a>
+      <a class="btn" href="#contact">Start a project</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow"><b>●</b>&nbsp; Software studio · Singapore</p>
+        <h1>We build the software your business <em>runs on.</em></h1>
+        <p class="lede">Warnie Kathy Studio designs, builds and maintains web and mobile applications, and helps teams make sound technology decisions.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Tell us about your project</a>
+          <a class="btn" href="#services">See what we do</a>
+        </div>
+      </div>
+
+      <div class="panel" aria-hidden="true">
+        <svg class="mark" viewBox="0 0 112 64">
+          <path class="ink" d="M8 22 L18 52 L30 28 L42 52 L52 22"/>
+          <path class="ink cursor" d="M68 8 V52"/>
+          <path class="acc" d="M98 22 L80 37 L98 52"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>Two practices, one team that owns the work end to end.</h2>
+      </div>
+
+      <div class="practices">
+        <article class="practice">
+          <span class="practice-tag">&lt;build /&gt;</span>
+          <h3>Software &amp; applications</h3>
+          <p>Custom products and internal tools, from first prototype to production. We write the code, set up the infrastructure and stay on to keep it running.</p>
+          <ul class="list">
+            <li><span>Web applications</span><span>dashboards, portals, SaaS</span></li>
+            <li><span>Mobile apps</span><span>iOS &amp; Android</span></li>
+            <li><span>Internal tools &amp; automation</span><span>replace the spreadsheet</span></li>
+            <li><span>Integrations &amp; APIs</span><span>payments, CRM, ERP</span></li>
+          </ul>
+        </article>
+
+        <article class="practice">
+          <span class="practice-tag">&lt;advise /&gt;</span>
+          <h3>Technology consulting</h3>
+          <p>Independent advice for founders and managers who need to decide what to build, what to buy and who to hire, before the money is spent.</p>
+          <ul class="list">
+            <li><span>Architecture &amp; code review</span><span>a second pair of eyes</span></li>
+            <li><span>Product &amp; technical roadmaps</span><span>what to build first</span></li>
+            <li><span>Vendor &amp; platform selection</span><span>build vs. buy</span></li>
+            <li><span>Fractional technical lead</span><span>part-time CTO support</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How we work</p>
+        <h2>You see working software early, and every week after.</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-n">01 / Scope</span>
+          <h3>Agree on the problem</h3>
+          <p>We define the users, the outcome and what "done" means, and write it down with a fixed estimate.</p>
+        </li>
+        <li>
+          <span class="step-n">02 / Prototype</span>
+          <h3>Click before we code</h3>
+          <p>A clickable prototype lets you test the idea with real users before development starts.</p>
+        </li>
+        <li>
+          <span class="step-n">03 / Build</span>
+          <h3>Ship in small steps</h3>
+          <p>Weekly releases you can open and try, with a short written update on what changed.</p>
+        </li>
+        <li>
+          <span class="step-n">04 / Run</span>
+          <h3>Keep it healthy</h3>
+          <p>Hosting, monitoring and fixes after launch, so the software keeps working as your business grows.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Our commitments</p>
+        <h2>Small studio, direct line.</h2>
+      </div>
+      <div class="commit">
+        <div>
+          <h3>You talk to the builders</h3>
+          <p>The people on your calls are the people writing your code. No hand-offs between sales and delivery.</p>
+        </div>
+        <div>
+          <h3>You own everything</h3>
+          <p>Source code, accounts, domains and data are in your name from day one.</p>
+        </div>
+        <div>
+          <h3>Plain-English updates</h3>
+          <p>Progress, risks and costs explained without jargon, so you can make decisions with confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <div class="wrap">
+      <h2>Tell us what you're building.</h2>
+      <div class="contact-card">
+        <div class="contact-row">
+          <span class="label">Email</span>
+          <div class="email-line">
+            <a class="email" id="email" href="mailto:support@warnie-kathy.com">support@warnie-kathy.com</a>
+            <button class="btn copy" id="copy-email" type="button">Copy</button>
+          </div>
+          <span class="copy-status" id="copy-status" aria-live="polite"></span>
+        </div>
+        <div class="contact-row">
+          <span class="label">Studio</span>
+          <span>2 Venture Drive, #19-21 Vision Exchange<br>Singapore 608526</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="lockup" href="#top" aria-label="Back to top">
+      <svg class="mark" viewBox="0 0 112 64" aria-hidden="true">
+        <path class="ink" d="M8 22 L18 52 L30 28 L42 52 L52 22"/>
+        <path class="ink" d="M68 8 V52"/>
+        <path class="acc" d="M98 22 L80 37 L98 52"/>
+      </svg>
+      <span class="lockup-text">
+        <span class="lockup-name">Warnie Kathy</span>
+        <span class="lockup-sub">Studio</span>
+      </span>
+    </a>
+    <div class="legal">
+      <span>© 2026 Warnie Kathy Studio Pte. Ltd.</span>
+      <span>UEN 202654360G</span>
+      <a href="https://www.warnie-kathy.com">warnie-kathy.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy-email');
+    var email = document.getElementById('email');
+    var status = document.getElementById('copy-status');
+    function selectText() {
+      var r = document.createRange();
+      r.selectNodeContents(email);
+      var s = window.getSelection();
+      s.removeAllRanges();
+      s.addRange(r);
+      status.textContent = 'Selected. Press Ctrl/Cmd + C to copy.';
+    }
+    btn.addEventListener('click', function () {
+      var text = email.textContent.trim();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          status.textContent = 'Copied to clipboard.';
+          btn.textContent = 'Copied';
+          setTimeout(function () { btn.textContent = 'Copy'; status.textContent = ''; }, 2000);
+        }, selectText);
+      } else {
+        selectText();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

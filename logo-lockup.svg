@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 64" width="780" height="128" role="img" aria-label="Warnie Kathy Studio">
+  <!-- Wordmark uses Schibsted Grotesk + JetBrains Mono (Google Fonts). Outline the text in a design tool before sending to print. -->
+  <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 22 L18 52 L30 28 L42 52 L52 22" stroke="#10201B"/>
+    <path d="M68 8 V52" stroke="#10201B"/>
+    <path d="M98 22 L80 37 L98 52" stroke="#2D46F0"/>
+  </g>
+  <text x="128" y="39" font-family="'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="31" letter-spacing="-0.8" fill="#10201B">Warnie Kathy</text>
+  <text x="129" y="56" font-family="'JetBrains Mono', Menlo, monospace" font-weight="500" font-size="10.5" letter-spacing="4.2" fill="#52645E">STUDIO · SINGAPORE</text>
+</svg>
